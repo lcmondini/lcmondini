@@ -15,6 +15,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Debug token
+        env:
+          T: ${{ secrets.GH_STATS_TOKEN }}
+        run: |
+          echo "length: ${#T}"
+          curl -s -o /dev/null -w "user status: %{http_code}\n" -H "Authorization: Bearer $T" https://api.github.com/user
+          curl -s -D - -o /dev/null -H "Authorization: Bearer $T" https://api.github.com/user | grep -i "x-oauth-scopes\|x-ratelimit-limit"
+
       - name: Generate GitHub Stats
         uses: stats-organization/github-readme-stats-action@v2
         with:

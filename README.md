@@ -71,13 +71,12 @@ Me chamo Lucas Mondini, sou apaixonado por tecnologia, desenvolvimento de softwa
 ### 📊 Estatísticas
 
 <p>
-  ![GitHub Stats](./profile/stats.svg)
-
-<img 
+  <img align="left" alt="GitHub Stats" height="200" src="./profile/stats.svg" />
+  <img 
       align="left" 
-      alt="GitHub Stats" 
+      alt="Top Languages" 
       height="200" 
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=lcmondini&&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=lcmondini&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
   />
 
 </p>

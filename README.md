@@ -1,6 +1,6 @@
 # 👩🏻‍💻 Lucas Mondini
 
-**`Desenvolvedora FullStack`**
+**`Engenheiro de Software`**
 
 Me chamo Lucas Mondini, sou apaixonado por tecnologia, desenvolvimento de software e criação de produtos digitais. Tenho interesse especial em desenvolvimento backend, arquitetura de software, inteligência artificial e gestão de produtos. Atualmente, dedico-me ao desenvolvimento de projetos próprios. Busco constantemente aprimorar meus conhecimentos, explorar novas tecnologias e transformar ideias em soluções que resolvam problemas reais.
 

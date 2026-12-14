@@ -71,13 +71,7 @@ Me chamo Lucas Mondini, sou apaixonado por tecnologia, desenvolvimento de softwa
 ### 📊 Estatísticas
 
 <p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=lcmondini&show_icons=true&theme=tokyonight&include_all_commits=false&locale=pt-br" 
-  />
+  ![GitHub Stats](./profile/stats.svg)
 
 <img 
       align="left" 
